@@ -1,0 +1,38 @@
+<h2>Seleção de Gênero Musical Preferido</h2>
+
+<p>Escolha um gênero musical:</p>
+
+<select id="musica">
+    <option value="0">Selecione...</option>
+    <option value="1">1 - Rock</option>
+    <option value="2">2 - Pop</option>
+    <option value="3">3 - Hip Hop</option>
+    <option value="4">4 - Eletrônica</option>
+    <option value="5">5 - Jazz</option>
+    <option value="6">6 - Clássica</option>
+</select>
+
+<button onclick="escolherMusica()">Confirmar</button>
+
+<p id="resultadoMusica"></p>
+
+<script>
+function escolherMusica() {
+    let opcao = Number(document.getElementById("musica").value);
+    let msg = "";
+
+    switch (opcao) {
+        case 1: msg = "Rock"; break;
+        case 2: msg = "Pop"; break;
+        case 3: msg = "Hip Hop"; break;
+        case 4: msg = "Eletrônica"; break;
+        case 5: msg = "Jazz"; break;
+        case 6: msg = "Clássica"; break;
+        default:
+            msg = "Opção inválida! Escolha um número entre 1 e 6.";
+    }
+
+    document.getElementById("resultadoMusica").innerHTML =
+        "Seu gênero musical preferido é: " + msg;
+}
+</script>
